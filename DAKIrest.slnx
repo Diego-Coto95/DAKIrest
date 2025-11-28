@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DAKIrest.Core/DAKIrest.Core.csproj" />
+    <Project Path="src/DAKIrest.Data/DAKIrest.Data.csproj" />
+    <Project Path="src/DAKIrest.Tests/DAKIrest.Tests.csproj" />
+    <Project Path="src/DAKIrest.UI/DAKIrest.UI.csproj" />
+  </Folder>
+</Solution>
